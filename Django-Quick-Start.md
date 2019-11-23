@@ -11,7 +11,7 @@ I don't foresee us needing another app, since most of our stuff is intertwined, 
 We currently have 3 active urls (This structure will change soon, I think):
 * /teams/ (nothing)
 * /teams/game<int>/ (judging page)
-* /teams/game/ (list of games)
+* /teams/games/ (list of games)
 
 the websocket is currently served to /ws/game/ (we can have multiple connected here, and use this url to have different handlers for websockets on different pages)
 
