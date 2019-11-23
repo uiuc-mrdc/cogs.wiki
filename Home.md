@@ -1,6 +1,8 @@
 # Welcome to the cogs wiki!
 Here's some slightly more in depth start up info for contributing right now (Nov 2019)
 
+Check out the [Django Quick Start Page](https://github.com/uiuc-mrdc/cogs/wiki/Django-Quick-Start)!
+
 Right now everything is very preliminary, and subject to change if you think it should be done differently. A lot of it is more of a proof of concept/first attempt, and probably could be done better. Speak up and create a GitHub issue to communicate about these ideas to improve it.
 
 ## Goals of CoGS:
