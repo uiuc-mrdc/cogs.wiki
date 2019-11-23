@@ -9,9 +9,10 @@ I don't foresee us needing another app, since most of our stuff is intertwined, 
 ***
 
 We currently have 3 active urls (This structure will change soon, I think):
-* /teams/ (nothing)
-* /teams/game<int>/ (judging page)
-* /teams/games/ (list of games)
+* / (nothing, just the empty template)
+* /games/ (list of games)
+* /games/<int>/ (judging page for a game)
+* /admin/ (username: MRDC; password: password; used to manually add rows to the DB)
 
 the websocket is currently served to /ws/game/ (we can have multiple connected here, and use this url to have different handlers for websockets on different pages)
 
