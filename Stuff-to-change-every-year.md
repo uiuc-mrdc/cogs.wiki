@@ -15,7 +15,12 @@ This gives us the necessary data to create the teams and a user for each team. P
 
 # Change Judging Page Layout
 edit `team_management/templates/team_management/GameX.html` and `team_management/views.py`. 
-`views.py` sends lists of model objects, which act like dictionaries, to the template renderer to insert into the html. Using `input_style` in the `ScoringType` model, you can have `views.py` query different things in different groups. Then you can copy/paste different sections of `GameX.html` to insert those groups into.
+
+`views.py` sends `context` which is a dictionary of Python objects with string keys, to the Django template renderer to insert custom data from the db into the html. We are using `input_style` in the `ScoringType` db model to separate our scoring types into button clusters on the judging page. Then you can copy/paste different sections of `GameX.html` to organize your clusters. You should be able to just change which list the for loops loop over to get the other cluster. 
+
+Currently there are two input types we have. Standard buttons, which are buttons. They can have upper limits, or unlimited presses, and each action is separately recorded in the db, and can be deleted easily by the judge. The other input type is a text/button input. It is stored in the db as a single row with a count. The multiplier applies at the time the count is last updated, which is incorrect for many things, but correct for 2020's scoring balls, since they are counted at the end of the match.
+
+Setting `input_type` to anything not filtered into one of these clusters will not display it on the judging page. This is essential for things scored by external scripts like the Wizard towers from 2020.
 
 Also remove any superfluous html from the page, like the Potion Recipes from 2020.
 
