@@ -6,6 +6,7 @@ make a new `TeamData.csv` with at least these columns (can be done with a join, 
 1. **Email** - captain's email
 1. **Captain Name** - captain's name
 
+This gives us the necessary data to create the teams and a user for each team. Passwords for the users are randomly generated and can be emailed to the team captains upon initialization of the database. Passwords are not saved, and cannot be accessed to send out again, but password reset functionality is available through email.
 # Change Scoring Types in the Database
 ## Can be done two ways:
 1. Manually add them through the Django admin site `url: /admin/`. This is easiest, but the data will disappear if you remove the docker volume. This is not good if you are making any changes or doing any development, since you may have to remigrate the db.
