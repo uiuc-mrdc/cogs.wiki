@@ -1,6 +1,7 @@
 Sorry if this document isn't super organized yet. I'm just going to jot a bunch of things down for now.
 
 ## Web page structure
+
 * Use the REST API as much as possible to communicate with the server
   * scoring events, and game starts or pauses, etc.
 * Don’t use Django templating to load in data (use the API)
@@ -13,12 +14,15 @@ Sorry if this document isn't super organized yet. I'm just going to jot a bunch 
   * this means the 6th button's ID should be something like 'button6'
 
 ## Coding Style
+
 ### Python
-I don't know if this is right or not:
-* Variables: lower_case
+
+* Variables & Functions: snake_case
 * Classes: UpperCamelCase
-* Objects: lower_case
-* Functions: lowerCamelCase
+
+See here: https://www.python.org/dev/peps/pep-0008/#prescriptive-naming-conventions
+
 ### JavaScript
+
 match the Python schemes for this project
 
